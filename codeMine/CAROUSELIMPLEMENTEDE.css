@@ -1,0 +1,116 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+body{
+
+ width: 100vw;
+ height: 200vh;
+ 
+}
+.header{
+  width: 20vh;
+  background-color: green;
+  height: 100vh;
+  display :flex;
+  justify-content: center;
+  align-items: center;
+}
+ .main_section{
+  background-color:whitesmoke;
+  max-width:65vw;
+  font-size: 1rem;
+ 
+/*  
+  position : absolute;
+  bottom: 4rem;
+  right : 2rem;
+   */
+  position: relative;
+  
+ 
+  
+} 
+/* .text1{
+  float :left;
+}
+#text1{
+  float:left;
+} */
+.main_nav{
+  display :flex;
+  gap : 2rem;
+  font-size:2rem;
+  font-weight: bold;
+
+  
+  background-color: grey;
+ 
+}
+.main_nav h4{
+  margin-left: 2rem;
+}
+.block{
+
+  margin-bottom: 2rem;
+ 
+}
+.text{
+  scroll-margin-top:1rem;
+
+  min-width: 60vw;
+    
+
+  min-height: 23vh;
+  /* float:left; */
+
+  /* float property for making two items sit next to each other or you can insert image with content in same div so start content from the same height of image container after by using float.  */
+  margin-top:0.8rem;
+  /* border: solid 2px black; */
+ scroll-snap-align:start;
+  /* transform: rotate(180deg); */
+  padding : 0.5rem;
+  text-align: center;
+  
+}
+span{
+ 
+}
+.main_texter{
+  max-width: 65vw;
+ max-height: 25vh;
+  /* float:left; */
+ 
+  /* transform: rotate(180deg); */
+  overflow:auto;
+  border: 2px solid brown;
+  scroll-snap-type: y mandatory ;
+  scroll-behavior: smooth;
+ 
+  scrollbar-gutter: both edges ;
+  /* scrollbar-gutter: stable; */
+  /* when view more will appear then might scroll bar space will take container space and your content will shift or layout change so gutter will reserve space on both ends for scrollbar to dont interupt content */
+
+}
+.main_texter::-webkit-scrollbar{
+  width:1rem;
+  
+}
+.main_texter::-webkit-scrollbar-track{
+  background-color: orange ;
+  
+}
+.main_texter::-webkit-scrollbar-thumb{
+  width: 2rem;
+  height: 2rem;
+  background-color: blue;
+  border-radius: 5rem;
+  
+  
+}
+.main_texter::-webkit-scrollbar-corner{
+  background-color: red;
+}
+
+

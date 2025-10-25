@@ -1,0 +1,232 @@
+*{ 
+  margin: 0;
+  padding : 0;
+  box-sizing: border-box;
+}
+body{
+ 
+  font-size: 2rem;
+  color:white;
+ 
+}
+header{
+ 
+ min-height: 100vh;
+ background-color: darkgreen;
+ opacity : 1;
+}
+/* nav{
+  position :fixed;
+  top: 1rem;
+  width:100%;
+  z-index:1;
+  
+ 
+} */
+ul{
+ 
+  font-size: 3rem;
+  display :flex;
+  gap: 2rem;
+  background-color: aqua;
+  margin-left:1rem;
+  list-style-type: none ;
+}
+.away{
+  margin-left:auto;
+}
+.right{
+  margin-right:0.5rem;
+
+}
+aside{
+  position : absolute ;
+  right: 1rem;
+  top: 0;
+ 
+}
+
+@keyframes slide{ 
+  10%{
+  
+    
+    box-shadow: 0 0 0.5rem 1rem darkgreen;
+    opacity :1;
+ 
+  }
+  100%{
+   
+    box-shadow: 0 0 0.5rem 11rem darkgreen;
+    opacity :1;
+   
+   
+  
+  }
+
+}
+section{
+  position: relative;
+  background-color: red;
+  min-height: 100vh;
+  /* border: 0.1px solid black; */
+}
+/* .section1{
+  min-height: 100vh;
+} */
+
+/* .container{
+ position : relative;
+ left:10rem;
+ top: 20rem;
+ width : 40rem;
+ height: 40rem;
+ border-radius: 50%;
+
+  background-color: white;
+  display : flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid black;
+  
+  
+ 
+} */
+.textContainer{
+  width: 30rem;
+  height: auto;
+  position: absolute;
+  top: 47rem;
+  left: 16rem;
+  z-index:2;
+  color: whitesmoke;
+  
+}
+.text{
+ font-size: 2.5rem;
+  
+}
+.text::first-letter{
+  font-size: 4rem;
+}
+.text span{
+  text-decoration: underline;
+}
+.text2{
+  font-size: 1.5rem;
+  margin-top: 1rem;
+  text-align: center;
+}
+main{
+  position :relative;
+  
+}
+
+.third{
+background-color: orange;
+min-height: 159vh;
+}
+
+.over{
+  position : absolute ;
+  top:40.4rem;
+  left: 28rem;
+  width: 4rem;
+  height: 4rem;
+  background-color: white;
+  border-radius: 50%;
+  
+}
+
+ .container span{
+   position : absolute;
+   color: blue;
+  transform:rotate(calc(30deg * var(--i)));
+  inset: 16.5rem;
+  text-align: center;
+ 
+ 
+}
+.container span b{
+ 
+  color: darkgreen;
+  width: 1rem;
+  height: 1rem;
+  
+  display: inline-block;
+  background-color: darkgreen;
+  animation : slide 6s ease-in-out forwards;
+
+}
+/* .side{
+   position: sticky;
+   width: 50%;
+   height : 30%;
+   color:bisque;
+   font-size: 3rem;
+   left: 6%;
+   top: 1%;
+   background-color:yellow;
+ } */
+ /* .third{
+   min-height:100vh;
+   background-color: darkgreen;
+   position :relative;
+  
+ } */
+ .lorem{
+   width : 20rem;
+   height: 16rem;
+   color: white;
+   
+ }
+ .cSticky{
+   position : sticky;
+   left: 1rem;
+   top: 1rem;
+   width: 20rem;
+   height :20rem;
+   background-color: blueviolet;
+   
+   
+ }
+ .rSide{
+   position : sticky;
+  left: 2rem;
+   top: 71rem;
+   
+  
+ 
+   
+ }
+ /* .lSide{
+  position : sticky;
+  left: 1rem;
+   top:26rem;
+ } */
+ .img{
+   width: 60%;
+   height :35%;
+   border-radius: 50%;
+   position : absolute;
+   top:30%;
+   left: 20%;
+   
+   
+ }
+ .shop{
+   position : absolute ;
+   bottom : 20rem;
+   right: 5rem;
+   font-size: 2rem;
+   background-color: whitesmoke;
+   color:black;
+   width: 14rem;
+   height :4rem;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   font-weight: bold;
+   
+ }
+ 
+

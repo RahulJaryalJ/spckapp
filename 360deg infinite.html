@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  
+  <style>
+    div{
+      width:400px;
+      height : 400px;
+      display :grid;
+      place-content:center;
+      background:red;
+    }
+    .home{
+      width :400px;
+      height :400px;
+      background: orange;
+      transition: transform 4s linear;
+      /* transition property according to what you describe in hover property. it could either be width, heigth or transform using rotate funcditon or vice skew scale, translate; */
+
+      /* animation: anime 1s  infinite linear ; */
+      /* infinite we use in animation  */
+     
+    }
+    .home:hover{
+      transform: rotate(720deg);
+    }
+    /* @keyframes anime {
+      from{
+        transform:rotate(0deg);
+      }to{
+        transform:rotate(360deg);
+      } 
+    } */
+  </style>
+</head>
+
+<body>
+
+<div class=home>homeless</div>
+<div>things are coming</div>
+</body>
+</html>
